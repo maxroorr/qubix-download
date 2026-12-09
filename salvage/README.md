@@ -14,6 +14,9 @@
 
 <a href="https://apps.microsoft.com/detail/9MT8RLN7LJS5"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get SALVAGE From Microsoft"></a>
 
+<a href="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/salvage-tour.mp4"><img src="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/salvage-tour-play.jpg" width="100%" alt="Watch the SALVAGE product tour video"></a>
+<sub><b>▶ Watch The 1-Minute Product Tour</b></sub>
+
 <a href="https://github.com/maxroorr/nexora-salvage/releases/latest"><img src="https://img.shields.io/badge/Download-Latest%20Release-C6FF00?style=for-the-badge&logo=windows&logoColor=000000&labelColor=0B0D0A" alt="Download the latest release"></a>
 <a href="https://maxroorr.github.io/nexora-salvage/"><img src="https://img.shields.io/badge/Website-SALVAGE-0B0D0A?style=for-the-badge&logo=googlechrome&logoColor=C6FF00" alt="SALVAGE website"></a>
 <a href="https://nexorallc.gumroad.com/l/asalvage"><img src="https://img.shields.io/badge/Gumroad-Get%20SALVAGE-0B0D0A?style=for-the-badge&logo=gumroad&logoColor=C6FF00" alt="Get SALVAGE on Gumroad"></a>

@@ -120,6 +120,16 @@ He is also the founder of **The Ray Perfumes**, and shares business and tech kno
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
+## Product Tours
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/sendvora-tour.mp4"><img src="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/sendvora-tour-play.jpg" width="100%" alt="Watch the Sendvora product tour"/></a><br><b>Sendvora</b> · <a href="https://apps.microsoft.com/detail/9NTL05T2MG58">Microsoft Store</a></td>
+<td width="33%" align="center"><a href="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/salvage-tour.mp4"><img src="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/salvage-tour-play.jpg" width="100%" alt="Watch the SALVAGE product tour"/></a><br><b>SALVAGE</b> · <a href="https://apps.microsoft.com/detail/9MT8RLN7LJS5">Microsoft Store</a></td>
+<td width="33%" align="center"><a href="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/qubix-tour.mp4"><img src="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/qubix-tour-play.jpg" width="100%" alt="Watch the QUBIX Office Suite product tour"/></a><br><b>QUBIX Office Suite</b> · <a href="https://qubix.nexorallc.co">Download Free</a></td>
+</tr>
+</table>
+
 ## GitHub Activity
 
 <p align="center">
