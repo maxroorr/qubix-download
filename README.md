@@ -6,7 +6,8 @@
 
 <p align="center"><a href="https://github.com/maxroorr/qubix-download/raw/main/QUBIX-Office-Setup.exe"><b>⬇ Download QUBIX For Windows (64-Bit)</b></a> · <a href="https://qubix.nexorallc.co">Website</a></p>
 
-<p align="center"><img src="media/poster.jpg" alt="QUBIX Office Suite"></p>
+<p align="center"><a href="https://cdn.jsdelivr.net/gh/maxroorr/qubix-download@main/videos/qubix-tour.mp4"><img src="videos/qubix-tour-play.jpg" width="100%" alt="Watch the QUBIX Office Suite product tour video"></a><br><sub><b>▶ Watch The 1-Minute Product Tour</b></sub></p>
+
 
 ## What's Inside
 
