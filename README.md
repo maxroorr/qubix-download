@@ -17,8 +17,17 @@
 | **Grid** | Spreadsheets — open and save Excel (.xlsx), 400+ formulas, pivot tables, filters, conditional formatting |
 | **Stage** | Presentations — themes, 3D transitions, animations, full-screen presenting, export PowerPoint (.pptx) and PDF |
 | **Notes** | Quick notebooks — checklists, pins, colors, search, export Markdown |
+| **PDF Studio** | Open PDFs to highlight, draw, add text and sign; rotate, reorder, merge and extract pages; watermarks, page numbers, images to PDF |
+| **Canvas** | Infinite whiteboard — sticky notes, shapes, arrows, pen and marker, images, PNG export |
+| **Base** | Database tables — typed fields, sorting, filters, card and summary views, CSV import and export |
+| **Inbox** | Mail (Gmail, Yahoo, Zoho, iCloud or any IMAP) and a calendar with reminders and .ics export |
+| **Forms** | Forms and surveys — 10 question types, fill-in mode, response charts, CSV export, shareable web form |
+| **Studio** | Graphic design — Instagram, YouTube, Facebook, LinkedIn, posters and business cards with templates |
+| **Planner** | Kanban boards — drag and drop, priorities, due dates, labels, checklists, list and calendar views |
 
-Coming in free updates: PDF Studio, Canvas, Base, Inbox, Forms, Studio and Planner.
+**Version 1.1.0** — all eleven apps are now available.
+
+<p align="center"><img src="media/shot-pdf.jpg" width="49%" alt="QUBIX PDF Studio"> <img src="media/shot-studio.jpg" width="49%" alt="QUBIX Studio"><br><img src="media/shot-planner.jpg" width="49%" alt="QUBIX Planner"> <img src="media/shot-inbox.jpg" width="49%" alt="QUBIX Inbox"></p>
 
 ## Highlights
 
